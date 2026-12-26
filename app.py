@@ -1,9 +1,9 @@
 
 import streamlit as st
-from src.sentiment_analysis import show_weather_fact_checker
-from src.earthquake_monitoring import show_earthquake_monitoring
-from src.tsunami_monitoring import show_tsunami_monitoring
-from src.flood_prediction_analysis import show_flood_prediction
+from sentiment_analysis import show_weather_fact_checker
+from earthquake_monitoring import show_earthquake_monitoring
+from tsunami_monitoring import show_tsunami_monitoring
+from flood_prediction_analysis import show_flood_prediction
 
 # ==========================================
 # 0. PAGE CONFIG
