@@ -1,0 +1,11 @@
+
+pandas
+numpy
+scikit-learn
+streamlit
+plotly
+folium
+streamlit-folium
+requests
+python-dotenv
+joblib
